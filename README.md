@@ -1,18 +1,25 @@
 ﻿# PYCSON Footprints
 
-Private engineering footprints and architecture notes for the PYCSON project.
+Selected engineering footprints and architecture notes for the PYCSON project.
 
 PYCSON is an AI-assisted CS2 / CSGO skin market research and decision-support system.
 
-## Current Stage
+## Research update · 22 December 2026
 
-PYCSON has completed its first major internal big-loop closure: V429.
+**[PYCSON 2.5.3 · When 31 of 32 bids disappeared](milestones/2026-12-22-pycson-2.5.3/)** · [中文记录](milestones/2026-12-22-pycson-2.5.3/README.zh-CN.md) · [Reproduce the arithmetic](milestones/2026-12-22-pycson-2.5.3/REPLAY.md)
 
-The project has now entered the V430 readonly multi-source / local price pipeline stage.
+Two passes over four order books exposed a filtering error. The analyser discarded
+31 bids because their buyer identifiers were null. The revised analysis separates a single-item quote
+from evidence of distinct buyers. Losing the top Glock bid reversed both paper estimates.
+The correction passed offline replay. Live execution remains untested.
 
-Current direction:
+## Earlier V-series context
 
-- V430B_BUFF_FIRST_LOCAL_SOURCE_SCHEMA_REVIEW_OR_HOLD
+V429 completed the first internal end-to-end review.
+
+V430 introduced a read-only, multi-source local price pipeline.
+
+The earlier V430B work is recorded under `V430B_BUFF_FIRST_LOCAL_SOURCE_SCHEMA_REVIEW_OR_HOLD`.
 
 ## Repository Purpose
 

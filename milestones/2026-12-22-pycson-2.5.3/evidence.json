@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "scope": "Read-only research. Aggregate snapshot. No fills observed.",
+  "unit": "USD mills (1000 mills = 1 USD) except named USD and percentage fields.",
+  "earlier_checks": {
+    "prior_50_seen_again": 16,
+    "replacement_positive_cases": {
+      "Mil_Normal": [
+        10,
+        35,
+        52
+      ],
+      "Res_Normal": [
+        10,
+        26,
+        20
+      ]
+    },
+    "replacement_cases_per_contract": [
+      10,
+      45,
+      120
+    ],
+    "positive_subsets_of_127": {
+      "forward": [
+        {
+          "sell_pct": 6,
+          "withdraw_pct": 0,
+          "repeat_haircut_pct": 0,
+          "count": 0
+        },
+        {
+          "sell_pct": 2,
+          "withdraw_pct": 0,
+          "repeat_haircut_pct": 0,
+          "count": 127
+        },
+        {
+          "sell_pct": 2,
+          "withdraw_pct": 0,
+          "repeat_haircut_pct": 5,
+          "count": 89
+        },
+        {
+          "sell_pct": 2,
+          "withdraw_pct": 1.5,
+          "repeat_haircut_pct": 5,
+          "count": 18
+        }
+      ],
+      "late": [
+        {
+          "sell_pct": 6,
+          "withdraw_pct": 0,
+          "repeat_haircut_pct": 0,
+          "count": 0
+        },
+        {
+          "sell_pct": 2,
+          "withdraw_pct": 0,
+          "repeat_haircut_pct": 0,
+          "count": 127
+        },
+        {
+          "sell_pct": 2,
+          "withdraw_pct": 0,
+          "repeat_haircut_pct": 5,
+          "count": 84
+        },
+        {
+          "sell_pct": 2,
+          "withdraw_pct": 1.5,
+          "repeat_haircut_pct": 5,
+          "count": 17
+        }
+      ]
+    }
+  },
+  "capture": {
+    "first_report_utc": "2026-12-22T03:24:39.698545+00:00",
+    "diagnostic_report_utc": "2026-12-22T03:45:46.920021+00:00",
+    "seconds": 21.86,
+    "material_window_utc": [
+      "2026-12-22T02:17:14.702642+00:00",
+      "2026-12-22T02:18:56.582249+00:00"
+    ],
+    "uploads": 2,
+    "distinct_diagnostic_files": 1
+  },
+  "books": [
+    {
+      "item": "AK-47",
+      "rows_each_pass": 8,
+      "common_order_count": 8,
+      "null_only": 7,
+      "identified": 1,
+      "top": 65610,
+      "second": 65460,
+      "historical_sales_30d": 5,
+      "historical_sales_90d": 9
+    },
+    {
+      "item": "AWP",
+      "rows_each_pass": 11,
+      "common_order_count": 11,
+      "null_only": 11,
+      "identified": 0,
+      "top": 50075,
+      "second": 49924,
+      "historical_sales_30d": 17,
+      "historical_sales_90d": 25
+    },
+    {
+      "item": "Glock-18",
+      "rows_each_pass": 3,
+      "common_order_count": 3,
+      "null_only": 3,
+      "identified": 0,
+      "top": 41327,
+      "second": 25188,
+      "historical_sales_30d": 2,
+      "historical_sales_90d": 4
+    },
+    {
+      "item": "M4A1-S",
+      "rows_each_pass": 10,
+      "common_order_count": 10,
+      "null_only": 10,
+      "identified": 0,
+      "top": 69683,
+      "second": 68627,
+      "historical_sales_30d": 19,
+      "historical_sales_90d": 29
+    }
+  ],
+  "assumptions_bps": {
+    "input_buffer": 300,
+    "quote_haircut": 300,
+    "sell_base": 200,
+    "sell_high": 600,
+    "withdrawal": 150
+  },
+  "cases": {
+    "A": {
+      "input_sum": 49631,
+      "weights_pct": [
+        10,
+        10,
+        40,
+        40
+      ],
+      "buffered_cost_usd": "51.11993",
+      "scenarios": {
+        "top": {
+          "expected_net_usd": "1.289417",
+          "roi_pct": "2.5223"
+        },
+        "glock_second": {
+          "expected_net_usd": "-4.755226",
+          "roi_pct": "-9.3021"
+        },
+        "all_second": {
+          "expected_net_usd": "-5.178921",
+          "roi_pct": "-10.1309"
+        },
+        "top_sell_6pct": {
+          "expected_net_usd": "-0.849740",
+          "roi_pct": "-1.6622"
+        }
+      }
+    },
+    "B": {
+      "input_sum": 50711,
+      "weights_pct": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "buffered_cost_usd": "52.23233",
+      "scenarios": {
+        "top": {
+          "expected_net_usd": "0.833626",
+          "roi_pct": "1.5960"
+        },
+        "glock_second": {
+          "expected_net_usd": "-2.944276",
+          "roi_pct": "-5.6369"
+        },
+        "all_second": {
+          "expected_net_usd": "-3.261930",
+          "roi_pct": "-6.2450"
+        },
+        "top_sell_6pct": {
+          "expected_net_usd": "-1.332332",
+          "roi_pct": "-2.5508"
+        }
+      }
+    }
+  },
+  "local_artifact_sha256": {
+    "PYCSON_2_2.zip": "bb246d07942457d58ec1d2a68b98d9e00f9611b31ffdd31c4a520082e8413f7d",
+    "PYCSON_2_3.zip": "ea2a2adffe669baf645371c02bf27036e59548c74cca38979173d1b89a948963",
+    "PYCSON_2_4.zip": "fcc72bc7cdcf8b99e0d00265441045493fc95a288385a41e7a7783bfc06c7792",
+    "PYCSON_2_5.zip": "1cb1bde4f99bfb3d1901dbf8b21b3f905fd8a39331fb9b2c776e75003ac86693",
+    "PYCSON_2_5_1_Windows.zip": "f0dc063130cb227b75f222712ccd63b6f9d1da85f72eef5b16e936e6ffde7bf1",
+    "PYCSON_2_5_2_Windows.zip": "b7c1d8ef92b90b22f5d7000aa969d93471353fc45725b07eb20fcf824147d9bf",
+    "PYCSON_2_5_3_Windows.zip": "6f59ac87c52418680d93673a091d7e6cd4a8433876c2a23c0378ac22e829f73b",
+    "report_1124": "7c801f33f689ee89ce7cc1cf2304e82c0740c43ee9255309465a6bdd22840b4d",
+    "report_1145": "17a00edf314db8c5df526d02355dd59038a4824d861e1926875770e380584913"
+  },
+  "checks": {
+    "small_solver_comparisons": 300,
+    "random_assignment_comparisons": 250,
+    "new_null_identity_tests": 4,
+    "production_queries_by_v253_in_this_check": 0
+  }
+}
